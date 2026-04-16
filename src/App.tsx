@@ -126,8 +126,8 @@ const Pitch = ({
         >
           {/* Subtle Lawn Pattern */}
           <defs>
-            <pattern id="lawn" x="0" y="0" width="100" height="714" patternUnits="userSpaceOnUse">
-              <rect width="50" height="714" fill="white" fillOpacity="0.02" />
+            <pattern id="lawn" x="0" y="0" width="110" height="714" patternUnits="userSpaceOnUse">
+              <rect width="55" height="714" fill="white" fillOpacity="0.02" />
             </pattern>
           </defs>
           <rect x="-100" y="-71.5" width="1200" height="857" fill="url(#lawn)" />
