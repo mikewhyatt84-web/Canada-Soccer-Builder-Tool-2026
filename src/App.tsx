@@ -753,7 +753,7 @@ export default function App() {
     // Capture the internal pitch content directly to get full resolution
     toPng(pitchRef.current, { 
       cacheBust: true,
-      backgroundColor: '#22c55e',
+      backgroundColor: '#2e7d32',
       style: {
         transform: 'none', // Reset transformation for capture to get full pitch
       }
